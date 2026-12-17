@@ -154,6 +154,28 @@
     100% { box-shadow: 0 0 0 0 rgba(18, 184, 134, 0); }
   }
 
+  /* ---------- Deals banner ---------- */
+  .deals-banner-wrap { padding: 12px 0 2px; }
+  .deals-banner {
+    display: flex; align-items: center; gap: 12px;
+    background: var(--surface); border: 1px solid var(--line-strong); border-left: 4px solid var(--mint);
+    border-radius: 16px; padding: 12px 14px; box-shadow: var(--shadow);
+    text-decoration: none; transition: transform .16s, box-shadow .16s, border-color .16s;
+  }
+  .deals-banner:hover { transform: translateY(-2px); box-shadow: var(--shadow-hover); border-color: var(--mint); }
+  .deals-banner-ico {
+    flex: 0 0 auto; width: 38px; height: 38px; display: grid; place-items: center;
+    font-size: 19px; background: var(--amber-soft); border-radius: 12px;
+  }
+  .deals-banner-body { min-width: 0; flex: 1 1 auto; display: flex; flex-direction: column; gap: 2px; }
+  .deals-banner-body strong { font-size: 14.5px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink); }
+  .deals-banner-body small { font-size: 12px; font-weight: 600; color: var(--muted); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .deals-banner-go {
+    flex: 0 0 auto; width: 28px; height: 28px; display: grid; place-items: center;
+    border-radius: 50%; background: var(--mint); color: #fff; font-size: 15px; font-weight: 800;
+  }
+  @media (max-width: 420px) { .deals-banner-body small { display: none; } }
+
   /* ---------- Hero ---------- */
   .hero { padding: 30px 0 6px; }
   .eyebrow { font-size: 11.5px; font-weight: 800; letter-spacing: .1em; color: var(--mint-dark); margin: 0 0 8px; }
@@ -408,6 +430,17 @@
     <span class="live-pill"><span class="live-dot" aria-hidden="true"></span>매일 자동 갱신</span>
   </div>
 </header>
+
+<div class="container deals-banner-wrap">
+  <a class="deals-banner" href="/deals/">
+    <span class="deals-banner-ico" aria-hidden="true">🔥</span>
+    <span class="deals-banner-body">
+      <strong>오늘의 꿀템 쇼츠 특가 보러가기</strong>
+      <small>@Ggul_zip 이 매일 고르는 쿠팡 최저가 3종 · 날짜별로 계속 쌓여요</small>
+    </span>
+    <span class="deals-banner-go" aria-hidden="true">→</span>
+  </a>
+</div>
 
 <section class="hero container" aria-labelledby="pageTitle">
   <p class="eyebrow">DAILY BENEFIT CURATION</p>

@@ -1,0 +1,62 @@
+{
+  "channel": "@Ggul_zip",
+  "site": "오늘의 꿀템 모음",
+  "updated": "2026-12-17",
+  "disclosure": "이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+  "note": "가격은 작성 시점 기준이며, 쿠팡 와우회원가입니다. 재고·가격은 수시로 바뀔 수 있어요.",
+  "days": [
+    {
+      "date": "2026-12-17",
+      "label": "12월 17일 (목)",
+      "title": "오늘의 쿠팡 골드박스",
+      "shortsUrl": "",
+      "items": [
+        {
+          "rank": 1,
+          "tag": "겨울 가전",
+          "name": "홈플래닛 PTC 타워 리모컨 온풍기 DQ2133R",
+          "shortName": "PTC 타워 온풍기",
+          "listPrice": 111000,
+          "price": 36990,
+          "regularPrice": 39990,
+          "discount": 67,
+          "point": "자취방·원룸 난방비 절약",
+          "note": "리뷰 7,227 · 평점 4.5 · 리모컨 포함",
+          "image": "img/2026-12-17-1.jpg",
+          "url": "https://www.coupang.com/vp/products/6073583477?itemId=11224102499&vendorItemId=78501492576",
+          "shortUrl": ""
+        },
+        {
+          "rank": 2,
+          "tag": "뷰티",
+          "name": "ELLE PARIS 프로바이오티크 세라마이드 속보습 크림 100g",
+          "shortName": "세라마이드 크림 100g",
+          "listPrice": 26000,
+          "price": 6990,
+          "regularPrice": 7990,
+          "discount": 73,
+          "point": "건조한 겨울 피부 보습템",
+          "note": "리뷰 326 · 평점 5.0 · 100g 대용량",
+          "image": "img/2026-12-17-2.jpg",
+          "url": "https://www.coupang.com/vp/products/8350617034?itemId=24124672013&vendorItemId=91143812476",
+          "shortUrl": ""
+        },
+        {
+          "rank": 3,
+          "tag": "가전·디지털",
+          "name": "YINTO 도킹형 고속충전 PD 20W 보조배터리 XPB1-C",
+          "shortName": "도킹형 보조배터리 20W",
+          "listPrice": 39900,
+          "price": 11610,
+          "regularPrice": 12900,
+          "discount": 71,
+          "point": "출퇴근·여행 필수템",
+          "note": "리뷰 9,999+ · 평점 4.5 · C타입 일체형",
+          "image": "img/2026-12-17-3.jpg",
+          "url": "https://www.coupang.com/vp/products/8366830499?itemId=23627046116&vendorItemId=93877214577",
+          "shortUrl": ""
+        }
+      ]
+    }
+  ]
+}
