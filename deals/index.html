@@ -345,7 +345,7 @@
     const was = it.listPrice && it.listPrice > it.price ? `<s class="was">${won(it.listPrice)}</s>` : '';
     const disc = it.discount ? `<span class="disc">${esc(it.discount)}% ↓</span>` : '';
     const regular = (it.regularPrice && it.regularPrice > it.price)
-      ? `<span class="nw">· 일반 ${won(it.regularPrice)}</span>` : '';
+      ? `<span class="nw"> · 일반 ${won(it.regularPrice)}</span>` : '';
     return `
       <article class="item">
         <div class="item-top">
